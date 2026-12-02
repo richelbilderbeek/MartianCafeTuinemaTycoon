@@ -7,3 +7,4 @@ VCL
 Zensical
 café
 codecov
+GPL
