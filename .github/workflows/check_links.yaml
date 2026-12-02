@@ -1,5 +1,5 @@
 # Check links on the 13th day of the month.
-# 13th as the first letter of this repo is the 13th letter in the alphabet.
+# 13th as the first letter of the game name (Martian Cafe Tuinema Tycoon) is the 13th letter in the alphabet.
 on:
   push:
   pull_request:
