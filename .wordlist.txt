@@ -9,3 +9,6 @@ café
 codecov
 GPL
 io
+Devlog
+devlog
+itchio
