@@ -3,6 +3,7 @@
 Martian Café Tuinema Tycoon is a bartender game
 in which you serve beer to a café full of thirsty Martians.
 It was written by Joost van den Bogaart in 2005.
+Play it [in your browser](play.md) or at [itch.io](https://richelbilderbeek.itch.io/martian-caf-tuinema-tycoon).
 
 ![The bar](screenshot_bar.png)
 
